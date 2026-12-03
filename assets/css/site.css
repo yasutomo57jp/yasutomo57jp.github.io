@@ -468,12 +468,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   order: 1; font-size: var(--font-size-17); line-height: var(--line-height-150);
   font-weight: var(--font-weight-700); color: var(--color-neutral-solid-gray-900);
 }
-.pub-content { order: 1; }
 .pub-authors { order: 2; color: var(--color-neutral-solid-gray-800); }
 .pub-venue { order: 3; color: var(--color-neutral-solid-gray-800); }
+.pub-applicants, .pub-patent { order: 3; color: var(--color-neutral-solid-gray-800); }
+.pub-patent-number { font-weight: var(--font-weight-700); color: var(--color-neutral-solid-gray-900); }
 .pub-metadata { order: 4; font-size: var(--font-size-14); line-height: var(--line-height-170); color: var(--color-neutral-solid-gray-700); }
 .pub-metadata:empty { display: none; }
-.pub-authors mark, .pub-content mark {
+.pub-authors mark {
   color: var(--color-neutral-solid-gray-900); background: var(--key-100);
   font-weight: var(--font-weight-700); padding: 0 4px; border-radius: var(--border-radius-4);
 }
@@ -494,11 +495,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .pub-link:hover { color: var(--color-primitive-blue-1200); background: var(--key-50); border-color: var(--key-900); text-decoration-thickness: 3px; }
 .pub-link:active { color: var(--color-primitive-orange-800); }
 .pub-link[data-link-type="openaccess"]::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--key-700); }
-.pub-if, .pub-accepted {
+.pub-if, .pub-accepted, .pub-issn {
   display: inline-block; padding: 0 8px; border-radius: var(--border-radius-4);
   font-weight: var(--font-weight-700); color: var(--key-1200); background: var(--key-50); border: 1px solid var(--key-200);
 }
-.pub-accepted { color: var(--color-neutral-solid-gray-800); background: var(--color-neutral-solid-gray-50); border-color: var(--color-neutral-solid-gray-300); }
+.pub-accepted, .pub-issn { color: var(--color-neutral-solid-gray-800); background: var(--color-neutral-solid-gray-50); border-color: var(--color-neutral-solid-gray-300); }
 .no-results { padding: 24px; border: 1px dashed var(--color-neutral-solid-gray-420); border-radius: var(--border-radius-12); }
 
 @media (min-width: 1240px) {
